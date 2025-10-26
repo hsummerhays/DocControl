@@ -1,0 +1,5 @@
+SCC = This is a Source Code Control file
+
+[DocControl.vbp]
+SCC_Aux_Path = "\\data2\Data\VSS\MsdVss"
+SCC_Project_Name = "$/Manufacturing/DocControl/DocControl", NYJHAAAA

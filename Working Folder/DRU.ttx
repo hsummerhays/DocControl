@@ -1,0 +1,4 @@
+Document Type	String	100	Bill Of Materials
+Rev	String	10	AA
+Description	String	100	FG Finished Good
+Part	String	100	12345-67

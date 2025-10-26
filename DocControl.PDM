@@ -1,0 +1,768 @@
+[Root]
+Most Recent Package=DocControl
+
+
+[Package|DocControl Setup Script|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=C:\Manufacturing\Programming\DocControl\Setup
+
+[Package|DocControl Setup Script|Configure DAO ISAMs]
+Applicable=Yes
+Excel=No
+Text=No
+Xbase=Yes
+Paradox=No
+Lotus=No
+Exchange=No
+Jet 2.x=No
+
+[Package|DocControl Setup Script|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|DocControl Setup Script|Files Found]
+
+[Package|DocControl Setup Script|Files Released]
+
+[Package|DocControl Setup Script|Missing Dependency Information]
+
+[Package|DocControl Setup Script|Out-of-Date Dependency Information]
+
+[Package|DocControl Setup Script|Files Added]
+
+[Package|DocControl Setup Script|Files Removed]
+c:\manufacturing\programming\doccontrol\doccontrol.exe=
+l:\engineer\doccontrol\doccontrol.exe=
+
+[Package|DocControl Setup Script|Files In Project]
+C:\WINDOWS\SYSTEM\MSVBVM60.DLL=Yes
+C:\WINDOWS\SYSTEM\OLEAUT32.DLL=Yes
+C:\WINDOWS\SYSTEM\OLEPRO32.DLL=Yes
+C:\WINDOWS\SYSTEM\ASYCFILT.DLL=Yes
+C:\WINDOWS\SYSTEM\STDOLE2.TLB=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\Program Files\Common Files\Microsoft Shared\Dao\DAO350.DLL=Yes
+C:\WINDOWS\SYSTEM\msjet35.dll=Yes
+C:\WINDOWS\SYSTEM\MSJTER35.DLL=Yes
+C:\WINDOWS\SYSTEM\MSJINT35.DLL=Yes
+C:\WINDOWS\SYSTEM\VBAJET32.DLL=Yes
+C:\WINDOWS\SYSTEM\EXPSRV.DLL=Yes
+C:\WINDOWS\SYSTEM\MSRD2X35.DLL=Yes
+C:\WINDOWS\SYSTEM\msrepl35.dll=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT40.DLL=Yes
+C:\WINDOWS\SYSTEM\VB5DB.DLL=Yes
+C:\Program Files\Common Files\designer\MSDERUN.DLL=Yes
+C:\WINDOWS\SYSTEM\MSDBRPTR.DLL=Yes
+C:\WINDOWS\SYSTEM\MSSTDFMT.DLL=Yes
+C:\WINDOWS\SYSTEM\cpeaut32.dll=Yes
+C:\WINDOWS\SYSTEM\CRPE32.DLL=Yes
+C:\WINDOWS\SYSTEM\IMPLODE.DLL=Yes
+C:\WINDOWS\SYSTEM\ccsdk32.dll=Yes
+C:\WINDOWS\SYSTEM\crpaig32.dll=Yes
+C:\WINDOWS\SYSTEM\CRXLAT32.DLL=Yes
+C:\WINDOWS\SYSTEM\P2BACT.DLL=Yes
+C:\WINDOWS\SYSTEM\P2BBDE.DLL=Yes
+C:\WINDOWS\SYSTEM\p2bbnd.dll=Yes
+C:\WINDOWS\SYSTEM\P2BBTRV.DLL=Yes
+C:\WINDOWS\SYSTEM\p2bdao.dll=Yes
+C:\WINDOWS\SYSTEM\p2bxbse.dll=Yes
+C:\WINDOWS\SYSTEM\P2CTBTRV.DLL=Yes
+C:\WINDOWS\SYSTEM\p2ctdao.dll=Yes
+C:\WINDOWS\SYSTEM\P2IRACT.DLL=Yes
+C:\WINDOWS\SYSTEM\p2irdao.dll=Yes
+C:\WINDOWS\SYSTEM\P2IXBSE.DLL=Yes
+C:\WINDOWS\SYSTEM\P2LODBC.DLL=Yes
+C:\WINDOWS\SYSTEM\P2OESBSE.DLL=Yes
+C:\WINDOWS\SYSTEM\P2SACL.DLL=Yes
+C:\WINDOWS\SYSTEM\p2sdb2.dll=Yes
+C:\WINDOWS\SYSTEM\p2sevt.dll=Yes
+C:\WINDOWS\SYSTEM\P2SEXSR.DLL=Yes
+C:\WINDOWS\SYSTEM\P2SIFMX.DLL=Yes
+C:\WINDOWS\SYSTEM\P2SMAPI.DLL=Yes
+C:\WINDOWS\SYSTEM\P2smon.dll=Yes
+C:\WINDOWS\SYSTEM\p2sodbc.dll=Yes
+C:\WINDOWS\SYSTEM\p2sora7.dll=Yes
+C:\WINDOWS\SYSTEM\p2soutlk.dll=Yes
+C:\WINDOWS\SYSTEM\P2SREPL.DLL=Yes
+C:\WINDOWS\SYSTEM\p2ssql.dll=Yes
+C:\WINDOWS\SYSTEM\P2SSYB10.DLL=Yes
+C:\WINDOWS\SYSTEM\P2STRACK.DLL=Yes
+C:\WINDOWS\SYSTEM\P2SWBLG.DLL=Yes
+C:\WINDOWS\SYSTEM\U2DDISK.DLL=Yes
+C:\WINDOWS\SYSTEM\U2DMAPI.DLL=Yes
+C:\WINDOWS\SYSTEM\u2dnotes.dll=Yes
+C:\WINDOWS\SYSTEM\u2dpost.dll=Yes
+C:\WINDOWS\SYSTEM\U2DVIM.DLL=Yes
+C:\WINDOWS\SYSTEM\U2FCR.DLL=Yes
+C:\WINDOWS\SYSTEM\U2FDIF.DLL=Yes
+C:\WINDOWS\SYSTEM\U2FHTML.DLL=Yes
+C:\WINDOWS\SYSTEM\u2fodbc.dll=Yes
+C:\WINDOWS\SYSTEM\U2FRDEF.DLL=Yes
+C:\WINDOWS\SYSTEM\U2FREC.DLL=Yes
+C:\WINDOWS\SYSTEM\U2FRTF.DLL=Yes
+C:\WINDOWS\SYSTEM\U2FSEPV.DLL=Yes
+C:\WINDOWS\SYSTEM\u2ftext.dll=Yes
+C:\WINDOWS\SYSTEM\U2FWKS.DLL=Yes
+C:\WINDOWS\SYSTEM\u2fwordw.dll=Yes
+C:\WINDOWS\SYSTEM\u2fxls.dll=Yes
+C:\WINDOWS\SYSTEM\U25DTS.DLL=Yes
+C:\WINDOWS\SYSTEM\U25STORE.DLL=Yes
+C:\WINDOWS\SYSTEM\U25TOTAL.DLL=Yes
+C:\WINDOWS\SYSTEM\U2L2000.DLL=Yes
+C:\WINDOWS\SYSTEM\U2LBAR.DLL=Yes
+C:\WINDOWS\SYSTEM\u2lcom.dll=Yes
+C:\WINDOWS\SYSTEM\U2LDTS.DLL=Yes
+C:\WINDOWS\SYSTEM\U2LESBSE.DLL=Yes
+C:\WINDOWS\SYSTEM\U2LEXCH.DLL=Yes
+C:\WINDOWS\SYSTEM\U2LFINRA.DLL=Yes
+C:\WINDOWS\SYSTEM\U2LSAMP1.DLL=Yes
+C:\WINDOWS\SYSTEM\MFC42.DLL=Yes
+C:\WINDOWS\SYSTEM\MSVCRT.DLL=Yes
+C:\WINDOWS\SYSTEM\COMDLG32.OCX=Yes
+C:\WINDOWS\SYSTEM\DBLIST32.OCX=Yes
+C:\WINDOWS\SYSTEM\tdbg6.ocx=Yes
+C:\WINDOWS\SYSTEM\tdbgpp.dll=Yes
+C:\WINDOWS\SYSTEM\MSCOMCTL.OCX=Yes
+C:\WINDOWS\SYSTEM\MSXBSE35.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\WINDOWS\SYSTEM\VB6STKIT.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+L:\ENGINEER\DocControl\DocControl.exe=No
+
+[Package|DocControl Setup Script|Configure Registry Files]
+Applicable=No
+
+[Package|DocControl Setup Script|Configure Remote Servers]
+Applicable=No
+
+[Package|DocControl Setup Script|Install Locations]
+C:\WINDOWS\SYSTEM\MSVBVM60.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\OLEAUT32.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\OLEPRO32.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\ASYCFILT.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\STDOLE2.TLB=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Common Files\Microsoft Shared\Dao\DAO350.DLL=$(MSDAOPath)
+C:\WINDOWS\SYSTEM\msjet35.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\MSJTER35.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\MSJINT35.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\VBAJET32.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\EXPSRV.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\MSRD2X35.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\msrepl35.dll=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT40.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\VB5DB.DLL=$(WinSysPath)
+C:\Program Files\Common Files\designer\MSDERUN.DLL=$(CommonFiles)\designer
+C:\WINDOWS\SYSTEM\MSDBRPTR.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSSTDFMT.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\cpeaut32.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\CRPE32.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\IMPLODE.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\ccsdk32.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\crpaig32.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\CRXLAT32.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2BACT.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2BBDE.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\p2bbnd.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2BBTRV.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\p2bdao.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\p2bxbse.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2CTBTRV.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\p2ctdao.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2IRACT.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\p2irdao.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2IXBSE.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2LODBC.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2OESBSE.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2SACL.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\p2sdb2.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\p2sevt.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2SEXSR.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2SIFMX.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2SMAPI.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2smon.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\p2sodbc.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\p2sora7.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\p2soutlk.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2SREPL.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\p2ssql.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2SSYB10.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2STRACK.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2SWBLG.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\U2DDISK.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\U2DMAPI.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\u2dnotes.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\u2dpost.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\U2DVIM.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\U2FCR.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\U2FDIF.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\U2FHTML.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\u2fodbc.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\U2FRDEF.DLL=$(AppPath)
+C:\WINDOWS\SYSTEM\U2FREC.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\U2FRTF.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\U2FSEPV.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\u2ftext.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\U2FWKS.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\u2fwordw.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\u2fxls.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\U25DTS.DLL=$(AppPath)
+C:\WINDOWS\SYSTEM\U25STORE.DLL=$(AppPath)
+C:\WINDOWS\SYSTEM\U25TOTAL.DLL=$(AppPath)
+C:\WINDOWS\SYSTEM\U2L2000.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\U2LBAR.DLL=$(AppPath)
+C:\WINDOWS\SYSTEM\u2lcom.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\U2LDTS.DLL=$(AppPath)
+C:\WINDOWS\SYSTEM\U2LESBSE.DLL=$(AppPath)
+C:\WINDOWS\SYSTEM\U2LEXCH.DLL=$(AppPath)
+C:\WINDOWS\SYSTEM\U2LFINRA.DLL=$(AppPath)
+C:\WINDOWS\SYSTEM\U2LSAMP1.DLL=$(AppPath)
+C:\WINDOWS\SYSTEM\MFC42.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSVCRT.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\COMDLG32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\DBLIST32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\tdbg6.ocx=$(WinSysPath)
+C:\WINDOWS\SYSTEM\tdbgpp.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\MSCOMCTL.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSXBSE35.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=$(AppPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINDOWS\SYSTEM\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+
+[Package|DocControl Setup Script|Configure Shared Files]
+Applicable=Yes
+C:\WINDOWS\SYSTEM\U2FRDEF.DLL=No
+C:\WINDOWS\SYSTEM\U25DTS.DLL=No
+C:\WINDOWS\SYSTEM\U25STORE.DLL=No
+C:\WINDOWS\SYSTEM\U25TOTAL.DLL=No
+C:\WINDOWS\SYSTEM\U2LBAR.DLL=No
+C:\WINDOWS\SYSTEM\U2LDTS.DLL=No
+C:\WINDOWS\SYSTEM\U2LESBSE.DLL=No
+C:\WINDOWS\SYSTEM\U2LEXCH.DLL=No
+C:\WINDOWS\SYSTEM\U2LFINRA.DLL=No
+C:\WINDOWS\SYSTEM\U2LSAMP1.DLL=No
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=Yes
+
+[Package|DocControl Setup Script|Distribution]
+Type=single
+Size=1.44 MB
+Title=DocControl
+
+[Package|DocControl Setup Script|IconGroups]
+Group0=$(Start Menu)
+PrivateGroup0=True
+Parent0=
+
+[Package|DocControl Setup Script|$(Start Menu)]
+Icon1=DocControl.exe
+Title1=DocControl
+StartIn1=L:\Engineer\DocControl
+Key1=Icon3
+
+[Package|DocControl Setup Script|Package]
+PackageFolder=C:\Manufacturing\Programming\DocControl\Setup
+ProjectFolder=C:\Manufacturing\Programming\DocControl
+ServerSideCab=
+File1=C:\Manufacturing\Programming\DocControl\Setup\setup.exe
+File2=C:\Manufacturing\Programming\DocControl\Setup\Setup.Lst
+File3=C:\Manufacturing\Programming\DocControl\Setup\DocControl.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
+
+[Package|DocControl New Setup|IconGroups]
+Group0=$(Start Menu)
+PrivateGroup0=True
+Parent0=
+
+[Package|DocControl New Setup|$(Start Menu)]
+Icon1=DocControl.exe
+Title1=DocControl
+StartIn1=$(AppPath)
+Key1=Icon3
+
+
+[Package|DocControl New Setup|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=l:\ENGINEER\DocControl\SetupCry8_5
+
+[Package|DocControl New Setup|Configure DAO ISAMs]
+Applicable=Yes
+Excel=No
+Text=No
+Xbase=Yes
+Paradox=No
+Exchange=No
+Jet 2.x=No
+
+[Package|DocControl New Setup|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|DocControl New Setup|Files Found]
+
+[Package|DocControl New Setup|Files Released]
+
+[Package|DocControl New Setup|Missing Dependency Information]
+C:\WINNT\system32\cpeaut32.dll=
+
+[Package|DocControl New Setup|Out-of-Date Dependency Information]
+C:\WINNT\system32\tdbgpp.dll=
+C:\WINNT\system32\tdbg6.ocx=
+
+[Package|DocControl New Setup|Files Added]
+
+[Package|DocControl New Setup|Files Removed]
+\\capricorn\public\engineer\doccontrol\doccontrol temp.exe=
+
+[Package|DocControl New Setup|Files In Project]
+\\capricorn\Public\ENGINEER\DocControl\DocControl temp.exe=No
+C:\WINNT\system32\msvbvm60.dll=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\Program Files\Common Files\Microsoft Shared\DAO\dao350.dll=Yes
+C:\WINNT\system32\MSJET35.DLL=Yes
+C:\WINNT\system32\MSJTER35.DLL=Yes
+C:\WINNT\system32\MSJINT35.DLL=Yes
+C:\WINNT\system32\vbajet32.dll=Yes
+C:\WINNT\system32\expsrv.dll=Yes
+C:\WINNT\system32\MSRD2X35.DLL=Yes
+C:\WINNT\system32\MSREPL35.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT40.DLL=Yes
+C:\WINNT\system32\VB5DB.DLL=Yes
+C:\WINNT\system32\cpeaut32.dll=Yes
+C:\WINNT\system32\Comdlg32.ocx=Yes
+C:\WINNT\system32\DBLIST32.OCX=Yes
+C:\WINNT\system32\tdbg6.ocx=Yes
+C:\WINNT\system32\tdbgpp.dll=Yes
+C:\WINNT\system32\MSCOMCTL.OCX=Yes
+C:\WINNT\system32\MSXBSE35.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\WINNT\system32\VB6STKIT.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+
+[Package|DocControl New Setup|Configure Registry Files]
+Applicable=No
+
+[Package|DocControl New Setup|Configure Remote Servers]
+Applicable=No
+
+[Package|DocControl New Setup|Install Locations]
+C:\Manufacturing\Programming\DocControl\DocControl.exe=$(AppPath)
+C:\WINDOWS\SYSTEM\MSVBVM60.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\OLEAUT32.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\OLEPRO32.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\ASYCFILT.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\STDOLE2.TLB=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Common Files\Microsoft Shared\Dao\DAO350.DLL=$(MSDAOPath)
+C:\WINDOWS\SYSTEM\msjet35.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\MSJTER35.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\MSJINT35.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\VBAJET32.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\EXPSRV.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\MSRD2X35.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\msrepl35.dll=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT40.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\VB5DB.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\cpeaut32.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\CRPE32.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\IMPLODE.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\ccsdk32.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\crpaig32.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\CRXLAT32.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2BACT.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2BBDE.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\p2bbnd.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2BBTRV.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\p2bdao.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\p2bxbse.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2CTBTRV.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\p2ctdao.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2IRACT.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\p2irdao.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2IXBSE.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2LODBC.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2OESBSE.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2SACL.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\p2sdb2.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\p2sevt.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2SEXSR.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2SIFMX.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2SMAPI.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2smon.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\p2sodbc.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\p2sora7.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\p2soutlk.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2SREPL.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\p2ssql.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2SSYB10.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2STRACK.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2SWBLG.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\U2DDISK.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\U2DMAPI.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\u2dnotes.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\u2dpost.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\U2DVIM.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\U2FCR.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\U2FDIF.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\U2FHTML.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\u2fodbc.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\U2FRDEF.DLL=$(AppPath)
+C:\WINDOWS\SYSTEM\U2FREC.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\U2FRTF.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\U2FSEPV.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\u2ftext.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\U2FWKS.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\u2fwordw.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\u2fxls.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\U25DTS.DLL=$(AppPath)
+C:\WINDOWS\SYSTEM\U25STORE.DLL=$(AppPath)
+C:\WINDOWS\SYSTEM\U25TOTAL.DLL=$(AppPath)
+C:\WINDOWS\SYSTEM\U2L2000.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\U2LBAR.DLL=$(AppPath)
+C:\WINDOWS\SYSTEM\u2lcom.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\U2LDTS.DLL=$(AppPath)
+C:\WINDOWS\SYSTEM\U2LESBSE.DLL=$(AppPath)
+C:\WINDOWS\SYSTEM\U2LEXCH.DLL=$(AppPath)
+C:\WINDOWS\SYSTEM\U2LFINRA.DLL=$(AppPath)
+C:\WINDOWS\SYSTEM\U2LSAMP1.DLL=$(AppPath)
+C:\WINDOWS\SYSTEM\MFC42.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSVCRT.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\COMDLG32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\DBLIST32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\tdbg6.ocx=$(WinSysPath)
+C:\WINDOWS\SYSTEM\tdbgpp.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\MSCOMCTL.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSXBSE35.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINDOWS\SYSTEM\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+\\capricorn\Public\ENGINEER\DocControl\DocControl temp.exe=$(AppPath)
+C:\WINNT\system32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=$(WinSysPathSysFile)
+C:\WINNT\system32\MSJET35.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\MSJTER35.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\MSJINT35.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\vbajet32.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\expsrv.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\MSRD2X35.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\MSREPL35.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\VB5DB.DLL=$(WinSysPath)
+C:\WINNT\system32\cpeaut32.dll=$(WinSysPath)
+C:\WINNT\system32\Comdlg32.ocx=$(WinSysPath)
+C:\WINNT\system32\DBLIST32.OCX=$(WinSysPath)
+C:\WINNT\system32\tdbg6.ocx=$(WinSysPath)
+C:\WINNT\system32\tdbgpp.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\MSCOMCTL.OCX=$(WinSysPath)
+C:\WINNT\system32\MSXBSE35.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+
+[Package|DocControl New Setup|Configure Shared Files]
+Applicable=No
+C:\Manufacturing\Programming\DocControl\DocControl.exe=No
+C:\WINDOWS\SYSTEM\U2FRDEF.DLL=No
+C:\WINDOWS\SYSTEM\U25DTS.DLL=No
+C:\WINDOWS\SYSTEM\U25STORE.DLL=No
+C:\WINDOWS\SYSTEM\U25TOTAL.DLL=No
+C:\WINDOWS\SYSTEM\U2LBAR.DLL=No
+C:\WINDOWS\SYSTEM\U2LDTS.DLL=No
+C:\WINDOWS\SYSTEM\U2LESBSE.DLL=No
+C:\WINDOWS\SYSTEM\U2LEXCH.DLL=No
+C:\WINDOWS\SYSTEM\U2LFINRA.DLL=No
+C:\WINDOWS\SYSTEM\U2LSAMP1.DLL=No
+
+[Package|DocControl New Setup|Distribution]
+Type=single
+Size=
+Title=DocControl
+
+[Package|DocControl New Setup|Package]
+PackageFolder=l:\ENGINEER\DocControl\SetupCry8_5
+ProjectFolder=C:\Manufacturing\Programming\DocControl
+ServerSideCab=
+File1=l:\ENGINEER\DocControl\SetupCry8_5\setup.exe
+File2=l:\ENGINEER\DocControl\SetupCry8_5\Setup.Lst
+File3=l:\ENGINEER\DocControl\SetupCry8_5\DocControl temp.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
+
+
+[Package|DocControl|DocControl]
+Icon1="DocControl temp.exe"
+Title1=DocControl
+StartIn1=$(AppPath)
+Key1=Icon1
+
+[Package|DocControl|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=q:\Engineer\DocControl\Setup
+
+[Package|DocControl|Configure DAO ISAMs]
+Applicable=Yes
+Xbase=Yes
+Excel=No
+Exchange=No
+Text=No
+Jet 2.x=No
+Paradox=No
+Lotus=No
+
+[Package|DocControl|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|DocControl|Files Found]
+crtslv.dll=C:\WINNT\system32\crtslv.dll
+
+[Package|DocControl|Files Released]
+Crystal=
+
+[Package|DocControl|Missing Dependency Information]
+C:\WINNT\system32\Crpaig80.dll=
+C:\WINNT\system32\msvcirt.dll=
+C:\WINNT\system32\msvcp60.dll=
+C:\WINNT\system32\p2bdao.dll=
+C:\WINNT\system32\p2ctdao.dll=
+C:\WINNT\system32\p2irdao.dll=
+C:\WINNT\system32\p2bxbse.dll=
+C:\WINNT\system32\p2sodbc.dll=
+C:\WINNT\system32\u2ddisk.dll=
+C:\WINNT\Crystal\u2dapp.dll=
+C:\WINNT\system32\u2dmapi.dll=
+C:\WINNT\system32\u2fhtml.dll=
+C:\WINNT\Crystal\crxf_pdf.dll=
+C:\WINNT\Crystal\crxf_rtf.dll=
+C:\WINNT\Crystal\u2fsepv.dll=
+C:\WINNT\Crystal\u2ftext.dll=
+C:\WINNT\Crystal\u2fwordw.dll=
+C:\WINNT\Crystal\u2fxml.dll=
+C:\WINNT\Crystal\u2fxls.dll=
+C:\WINNT\system32\exlate32.dll=
+C:\Program Files\Seagate Software\Shared\ExportModeller.dll=
+C:\Program Files\Seagate Software\Shared\crtslv.dll=
+
+[Package|DocControl|Out-of-Date Dependency Information]
+C:\WINNT\system32\tdbgpp.dll=
+C:\WINNT\system32\tdbg6.ocx=
+
+[Package|DocControl|Files Added]
+C:\WINNT\system32\crpe32.dll=
+C:\WINNT\system32\Crpaig80.dll=
+C:\WINNT\system32\msvcirt.dll=
+C:\WINNT\system32\msvcp60.dll=
+C:\WINNT\system32\p2bdao.dll=
+C:\WINNT\system32\p2ctdao.dll=
+C:\WINNT\system32\p2irdao.dll=
+C:\WINNT\system32\p2bxbse.dll=
+C:\WINNT\system32\p2sodbc.dll=
+C:\WINNT\system32\u2ddisk.dll=
+C:\WINNT\Crystal\u2dapp.dll=
+C:\WINNT\system32\u2dmapi.dll=
+C:\WINNT\system32\u2fhtml.dll=
+C:\WINNT\Crystal\crxf_pdf.dll=
+C:\WINNT\Crystal\crxf_rtf.dll=
+C:\WINNT\Crystal\u2fsepv.dll=
+C:\WINNT\Crystal\u2ftext.dll=
+C:\WINNT\Crystal\u2fwordw.dll=
+C:\WINNT\Crystal\u2fxml.dll=
+C:\WINNT\Crystal\u2fxls.dll=
+C:\WINNT\system32\exlate32.dll=
+C:\Program Files\Seagate Software\Shared\ExportModeller.dll=
+C:\Program Files\Seagate Software\Shared\crtslv.dll=
+
+[Package|DocControl|Files Removed]
+c:\manufacturing\programming\doccontrol\doccontrol.exe=
+
+[Package|DocControl|Files In Project]
+C:\WINNT\system32\msvbvm60.dll=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\Program Files\Common Files\Microsoft Shared\DAO\dao350.dll=Yes
+C:\WINNT\system32\MSJET35.DLL=Yes
+C:\WINNT\system32\MSJTER35.DLL=Yes
+C:\WINNT\system32\MSJINT35.DLL=Yes
+C:\WINNT\system32\vbajet32.dll=Yes
+C:\WINNT\system32\expsrv.dll=Yes
+C:\WINNT\system32\MSRD2X35.DLL=Yes
+C:\WINNT\system32\MSREPL35.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT40.DLL=Yes
+C:\WINNT\system32\VB5DB.DLL=Yes
+C:\WINNT\system32\cpeaut32.dll=Yes
+C:\WINNT\system32\crpe32.dll=Yes
+C:\WINNT\system32\Crpaig80.dll=Yes
+C:\WINNT\system32\p2bdao.dll=Yes
+C:\WINNT\system32\p2ctdao.dll=Yes
+C:\WINNT\system32\p2irdao.dll=Yes
+C:\WINNT\system32\p2sodbc.dll=Yes
+C:\WINNT\Crystal\u2dapp.dll=Yes
+C:\WINNT\Crystal\crxf_rtf.dll=Yes
+C:\WINNT\Crystal\u2fsepv.dll=Yes
+C:\WINNT\Crystal\u2ftext.dll=Yes
+C:\WINNT\Crystal\u2fwordw.dll=Yes
+C:\WINNT\Crystal\u2fxls.dll=Yes
+C:\WINNT\Crystal\crxf_pdf.dll=Yes
+C:\WINNT\system32\Comdlg32.ocx=Yes
+C:\WINNT\system32\DBLIST32.OCX=Yes
+C:\WINNT\system32\tdbg6.ocx=Yes
+C:\WINNT\system32\tdbgpp.dll=Yes
+C:\WINNT\system32\MSCOMCTL.OCX=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\WINNT\system32\VB6STKIT.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+C:\Manufacturing\Programming\DocControl\DocControl.exe=No
+C:\WINNT\system32\MSXBSE35.DLL=Yes
+C:\WINNT\system32\msvcirt.dll=Yes
+C:\WINNT\system32\msvcp60.dll=Yes
+C:\WINNT\system32\p2bxbse.dll=Yes
+C:\WINNT\system32\u2ddisk.dll=Yes
+C:\WINNT\system32\u2dmapi.dll=Yes
+C:\WINNT\system32\u2fhtml.dll=Yes
+C:\WINNT\Crystal\u2fxml.dll=Yes
+C:\WINNT\system32\exlate32.dll=Yes
+C:\Program Files\Seagate Software\Shared\ExportModeller.dll=Yes
+C:\Program Files\Seagate Software\Shared\crtslv.dll=Yes
+
+[Package|DocControl|Configure Registry Files]
+Applicable=No
+
+[Package|DocControl|Configure Remote Servers]
+Applicable=No
+
+[Package|DocControl|Install Locations]
+\\capricorn\Public\ENGINEER\DocControl\DocControl temp.exe=$(AppPath)
+C:\WINNT\system32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Common Files\Microsoft Shared\DAO\dao350.dll=$(MSDAOPath)
+C:\WINNT\system32\MSJET35.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\MSJTER35.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\MSJINT35.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\vbajet32.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\expsrv.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\MSRD2X35.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\MSREPL35.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT40.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\VB5DB.DLL=$(WinSysPath)
+C:\WINNT\system32\cpeaut32.dll=$(WinSysPath)
+C:\WINNT\system32\crpe32.dll=$(WinSysPath)
+C:\WINNT\system32\implode.dll=$(WinSysPath)
+C:\WINNT\system32\Crpaig80.dll=$(WinSysPath)
+C:\WINNT\system32\msvcrt.dll=$(WinSysPath)
+C:\WINNT\system32\mfc42.dll=$(WinSysPath)
+C:\WINNT\Crystal\Crxlat32.dll=$(WinSysPath)
+C:\WINNT\Crystal\p2bbde.dll=$(WinSysPath)
+C:\WINNT\system32\P2bbnd.dll=$(WinSysPath)
+C:\WINNT\system32\p2bdao.dll=$(WinSysPath)
+C:\WINNT\Crystal\p2bxbse.dll=$(WinSysPath)
+C:\WINNT\system32\p2ctdao.dll=$(WinSysPath)
+C:\WINNT\system32\p2irdao.dll=$(WinSysPath)
+C:\WINNT\Crystal\p2sifmx.dll=$(WinSysPath)
+C:\WINNT\system32\P2smon.dll=$(WinSysPath)
+C:\WINNT\system32\p2sodbc.dll=$(WinSysPath)
+C:\WINNT\Crystal\p2sora7.dll=$(WinSysPath)
+C:\WINNT\Crystal\p2ssql.dll=$(WinSysPath)
+C:\WINNT\Crystal\p2ssyb10.dll=$(WinSysPath)
+C:\WINNT\Crystal\p2soledb.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2ddisk.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2dmapi.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2dnotes.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2dpost.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2dvim.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2dapp.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2fcr.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2fhtml.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2fodbc.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2frec.dll=$(WinSysPath)
+C:\WINNT\Crystal\crxf_rtf.dll=$(WinSysPath)
+C:\WINNT\system32\crtslv.dll=$(WinSysPath)
+C:\WINNT\system32\ExportModeller.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2fsepv.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2ftext.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2fwks.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2fwordw.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2fxls.dll=$(WinSysPath)
+C:\WINNT\Crystal\crxf_pdf.dll=$(WinSysPath)
+C:\WINNT\Crystal\u25dts.dll=$(WinSysPath)
+C:\WINNT\system32\U25STORE.DLL=$(WinSysPath)
+C:\WINNT\system32\U25TOTAL.DLL=$(WinSysPath)
+C:\WINNT\Crystal\u2l2000.dll=$(WinSysPath)
+C:\WINNT\system32\U2LBAR.DLL=$(WinSysPath)
+C:\WINNT\Crystal\u2lcom.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2ldts.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2lsamp1.dll=$(WinSysPath)
+C:\WINNT\Crystal\u252000.dll=$(WinSysPath)
+\program files\seagate software\shared\SSCSDK80.DLL=$(WinSysPath)
+C:\WINNT\system32\Comdlg32.ocx=$(WinSysPath)
+C:\WINNT\system32\DBLIST32.OCX=$(WinSysPath)
+C:\WINNT\system32\tdbg6.ocx=$(WinSysPath)
+C:\WINNT\system32\tdbgpp.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\MSCOMCTL.OCX=$(WinSysPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINNT\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+C:\WINNT\Crystal\crtslv.dll=$(WinSysPath)
+C:\WINNT\Crystal\ExportModeller.dll=$(WinSysPath)
+C:\WINNT\system32\MSXBSE35.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\msvcirt.dll=$(WinSysPath)
+C:\WINNT\system32\msvcp60.dll=$(WinSysPath)
+C:\WINNT\system32\p2bxbse.dll=$(WinSysPath)
+C:\WINNT\system32\u2ddisk.dll=$(WinSysPath)
+C:\WINNT\system32\u2dmapi.dll=$(WinSysPath)
+C:\WINNT\system32\u2fhtml.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2fxml.dll=$(WinSysPath)
+C:\WINNT\system32\exlate32.dll=$(WinSysPath)
+C:\Program Files\Seagate Software\Shared\ExportModeller.dll=$(WinSysPath)
+C:\Program Files\Seagate Software\Shared\crtslv.dll=$(WinSysPath)
+
+[Package|DocControl|Configure Shared Files]
+Applicable=No
+\\capricorn\Public\ENGINEER\DocControl\DocControl temp.exe=No
+C:\WINNT\system32\U25STORE.DLL=No
+C:\WINNT\system32\U25TOTAL.DLL=No
+C:\WINNT\system32\U2LBAR.DLL=No
+
+[Package|DocControl|Distribution]
+Type=single
+Size=
+Title=DocControl
+
+[Package|DocControl|IconGroups]
+Group0=$(Start Menu)
+PrivateGroup0=-1
+Parent0=
+
+[Package|DocControl|$(Start Menu)]
+Icon1=DocControl.exe
+Title1=DocControl
+StartIn1=Q:\Engineer\DocControl
+Key1=Icon2
+
+[Package|DocControl|Package]
+PackageFolder=q:\Engineer\DocControl\Setup
+ProjectFolder=C:\Manufacturing\Programming\DocControl
+ServerSideCab=
+File1=q:\Engineer\DocControl\Setup\setup.exe
+File2=q:\Engineer\DocControl\Setup\Setup.Lst
+File3=q:\Engineer\DocControl\Setup\DocControl.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
